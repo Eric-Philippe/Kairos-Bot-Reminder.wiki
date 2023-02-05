@@ -13,7 +13,6 @@ DEV="true"
 The file has to be located in the config folder in the src folder
 
 ```json
-mysql.json
 {
   "SQL_Option": {
     "host": "HOST_IP",
