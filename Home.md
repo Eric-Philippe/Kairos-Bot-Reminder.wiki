@@ -8,7 +8,7 @@ Here, you'll be able to find the documention about the project
 ## Client Documentation : 
 
 - [Introduction](https://github.com/Eric-Philippe/Kairos-Bot-Reminder/wiki/Introduction)
-- [Features]()
+- [Features](https://github.com/Eric-Philippe/Kairos-Bot-Reminder/wiki/Features)
 - [Invite it on your server]()
 - Commands -> Incoming . . .
 
