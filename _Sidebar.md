@@ -4,8 +4,6 @@
 
 [<kbd> <br> Go Back Home <br> </kbd>][Link]
 
-<br>
-
 ## Client Documentation : 
 
 - [Introduction](https://github.com/Eric-Philippe/Kairos-Bot-Reminder/wiki/Introduction)
