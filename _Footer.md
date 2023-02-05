@@ -1,4 +1,3 @@
-### [Back Home](https://github.com/Eric-Philippe/Kairos-Bot-Reminder/wiki)
-[<kbd> <br> KeyBinding Button <br> </kbd>][KBD]
+[<kbd> <br> Go Back Home <br> </kbd>][KBD](https://github.com/Eric-Philippe/Kairos-Bot-Reminder/wiki)
 
 [Eric PHILIPPE](https://github.com/Eric-Philippe)
