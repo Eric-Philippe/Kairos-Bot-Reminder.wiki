@@ -8,8 +8,6 @@ DEV="true"
 
 ```json
 mysql.json
-Find more examples documentation just here [Excel](DisplayTime_2023-1-15.ex.xlsx) and [PNG Graph](PolarAreaGraph.ex.png)
-
 {
   "SQL_Option": {
     "host": "HOST_IP",
