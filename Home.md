@@ -13,5 +13,5 @@ Here, you'll be able to find the documention about the project
 - Commands -> Incoming . . .
 
 ## Dev Documentation : 
-- [Install it]()
+- [Install it](https://github.com/Eric-Philippe/Kairos-Bot-Reminder/wiki/Install)
 - [Components]()
