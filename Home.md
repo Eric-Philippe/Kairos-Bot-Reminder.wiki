@@ -8,4 +8,4 @@ Glossary :
 - [Introduction]()
 - [Features]()
 - [Components]()
-- [Commands -> Incoming . . .]()
+- Commands -> Incoming . . .
