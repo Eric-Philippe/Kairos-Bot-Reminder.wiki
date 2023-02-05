@@ -6,7 +6,4 @@
 
 <br>
 
-<br> 
-<br>
-
 [Eric PHILIPPE](https://github.com/Eric-Philippe)
