@@ -9,7 +9,7 @@ Here, you'll be able to find the documention about the project
 
 - [Introduction](https://github.com/Eric-Philippe/Kairos-Bot-Reminder/wiki/Introduction)
 - [Features](https://github.com/Eric-Philippe/Kairos-Bot-Reminder/wiki/Features)
-- [Invite it on your server]()
+- [Invite it on your server](https://github.com/Eric-Philippe/Kairos-Bot-Reminder/wiki/Invite)
 - Commands -> Incoming . . .
 
 ## Dev Documentation : 
