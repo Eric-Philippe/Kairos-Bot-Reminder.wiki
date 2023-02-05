@@ -5,13 +5,13 @@ Here, you'll be able to find the documention about the project
 
 # Glossary : 
 
-## Client Doc' : 
+## Client Documentation : 
 
 - [Introduction](https://github.com/Eric-Philippe/Kairos-Bot-Reminder/wiki/Introduction)
 - [Features]()
 - [Invite it on your server]()
 - Commands -> Incoming . . .
 
-## Dev Doc' : 
+## Dev Documentation : 
 - [Install it]()
 - [Components]()
